@@ -1,0 +1,11 @@
+*.o
+*.a
+robot_demo
+tests/test_encoder_counter
+*.log
+build/
+*.dtb
+.env
+.env.*
+.idea/
+.vscode/
